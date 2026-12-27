@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calculate Percentage Of Savings</title><style>body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#17202a}label{display:block;margin:16px 0 6px;font-weight:bold}input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}button{margin-top:20px;padding:11px 22px;font-size:16px;cursor:pointer}#result{font-size:22px;font-weight:bold;margin-top:20px}</style></head><body>
+<h1>Calculate Percentage Of Savings</h1>
+<p>Percentage saved = ((regular price - sale price) / regular price) x 100. For a fuller explanation, use this <a href="https://percentagedecreasecalculator.com/percentage-of-savings-calculator/">percentage of savings calculator</a>.</p>
+<label for="regular">Regular price</label><input id="regular" type="number" value="200" step="any">
+<label for="sale">Sale price</label><input id="sale" type="number" value="140" step="any">
+<button id="calculate" type="button">Calculate</button>
+<p id="result" aria-live="polite"></p>
+<script>document.getElementById('calculate').addEventListener('click',function(){var r=parseFloat(document.getElementById('regular').value),s=parseFloat(document.getElementById('sale').value),o=document.getElementById('result');if(isNaN(r)||isNaN(s)||r===0){o.textContent='Please enter a non-zero regular price and a sale price.';return;}var saved=r-s,v=(saved/r)*100;o.textContent='You saved '+v.toFixed(2)+'% (amount saved: '+saved.toFixed(2)+')';});</script>
+</body></html>
